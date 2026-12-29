@@ -75,3 +75,7 @@ This integration uses the free [Open-Meteo API](https://open-meteo.com/en/docs) 
 ## Multiple Locations
 
 To monitor soil temperature at different locations, simply add the integration multiple times — each with a different zone. Create custom zones in Home Assistant under **Settings** → **Areas & Zones** → **Zones**.
+
+## License
+
+[MIT](LICENSE)
